@@ -1,0 +1,9 @@
+{
+  "name": "webhook-integration-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Laboratório de webhooks, idempotência e reconciliação com API simulada",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/server.js", "test": "node --test" }
+}
