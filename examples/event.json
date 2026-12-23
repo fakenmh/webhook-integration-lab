@@ -1,0 +1,8 @@
+{
+  "eventId": "evt-demo-001",
+  "type": "support.requested",
+  "data": {
+    "subject": "Pedido fictício de suporte",
+    "priority": "normal"
+  }
+}
