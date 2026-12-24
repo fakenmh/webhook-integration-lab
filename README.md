@@ -95,7 +95,7 @@ examples/event.json      # evento fictício
 
 Os testes incluem reentrega, payload inválido, conflito de ID, falha antes da gravação, resposta perdida depois da gravação, consulta de reconciliação indisponível, concorrência, ausência de ID válido na criação/reconciliação e chamadas HTTP reais em loopback.
 
-**Resultado local:** 10 de 10 testes aprovados no Node.js 24.24.0. Execute `npm test` para reproduzir. A rotina do GitHub Actions foi preparada, mas ainda não executada na plataforma.
+**Resultado local:** 10 de 10 testes aprovados no Node.js 24.24.0. Execute `npm test` para reproduzir. A primeira execução do [GitHub Actions](https://github.com/fakenmh/webhook-integration-lab/actions/runs/51464279774) foi concluída com sucesso.
 
 ## O que faltaria para produção
 
